@@ -1,0 +1,22 @@
+# ============================================
+# Pacotes AUR (yay/paru) — Arch only
+# Um por linha, # para comentários
+# ============================================
+
+# --- Shell ---
+zsh-theme-powerlevel10k-git
+
+# --- Dev tools ---
+bun-bin
+visual-studio-code-bin
+cmake-format
+
+# --- Apps ---
+obsidian
+google-chrome
+
+# --- Gaming ---
+proton-ge-custom-bin
+dxvk-bin
+vkd3d-proton-bin
+heroic-games-launcher-bin

@@ -1,0 +1,158 @@
+# ============================================
+# Lista unificada de pacotes
+# ============================================
+#
+# Formato:
+#   pacote                              — mesmo nome nas duas distros
+#   pacote | nome-arch | nome-ubuntu    — nomes diferentes por distro
+#   pacote | nome-arch | -              — apenas Arch
+#   pacote | - | nome-ubuntu            — apenas Ubuntu
+#
+# Linhas com # são ignoradas. Edite livremente.
+# ============================================
+
+# ── Core ─────────────────────────────────────
+git
+curl
+wget
+unzip
+zip
+tar
+htop
+btop
+tree
+jq
+ripgrep
+fzf
+openssh | openssh | openssh-client
+tmux
+man-db | man-db | -
+man-pages | man-pages | -
+base-devel | base-devel | -
+build-essential | - | build-essential
+software-properties-common | - | software-properties-common
+apt-transport-https | - | apt-transport-https
+ca-certificates | - | ca-certificates
+gnupg | - | gnupg
+lsb-release | - | lsb-release
+pacman-contrib | pacman-contrib | -
+
+# ── Kernel ───────────────────────────────────
+# Arch: kernel escolhido interativamente em 06-gaming.sh (zen / cachyos / ambos)
+linux-hwe | - | linux-generic-hwe-24.04
+
+# ── Shell ────────────────────────────────────
+zsh
+
+# ── C/C++ toolchain ─────────────────────────
+gcc
+gdb
+clang
+lldb
+cmake
+ninja | ninja | ninja-build
+make
+valgrind
+ccache
+clang-tools-extra | clang-tools-extra | clangd
+clang-format | - | clang-format
+clang-tidy | - | clang-tidy
+
+# ── Python ───────────────────────────────────
+python | python | python3
+python-pip | python-pip | python3-pip
+python-venv | python-virtualenv | python3-venv
+python-dev | - | python3-dev
+
+# ── Web / Node ───────────────────────────────
+nodejs
+npm
+
+# ── Computer Graphics / Intel UHD 620 ───────
+mesa
+mesa-32 | lib32-mesa | -
+vulkan-intel | vulkan-intel | mesa-vulkan-drivers
+vulkan-intel-32 | lib32-vulkan-intel | -
+intel-media-driver | intel-media-driver | intel-media-va-driver
+libva-intel-driver | libva-intel-driver | -
+libva-utils | libva-utils | vainfo
+intel-gpu-tools | intel-gpu-tools | -
+vulkan-tools
+vulkan-headers | vulkan-headers | -
+vulkan-icd-loader | vulkan-icd-loader | -
+vulkan-icd-loader-32 | lib32-vulkan-icd-loader | -
+glslang
+spirv-tools
+shaderc
+mesa-utils | - | mesa-utils
+glfw | glfw | libglfw3-dev
+
+# ── Wayland / Hyprland (Arch only) ──────────
+wayland | wayland | -
+wayland-protocols | wayland-protocols | -
+xorg-xwayland | xorg-xwayland | -
+hyprland | hyprland | -
+hyprpaper | hyprpaper | -
+xdg-desktop-portal-hyprland | xdg-desktop-portal-hyprland | -
+waybar | waybar | -
+rofi-wayland | rofi-wayland | -
+alacritty
+kitty
+grim | grim | -
+slurp | slurp | -
+wl-clipboard | wl-clipboard | -
+cliphist | cliphist | -
+mako | mako | -
+polkit-kde-agent | polkit-kde-agent | -
+brightnessctl | brightnessctl | -
+playerctl
+pamixer | pamixer | -
+pavucontrol
+bluez
+bluez-utils | bluez-utils | -
+network-manager-applet | network-manager-applet | -
+
+# ── Gaming / Wine ────────────────────────────
+wine | wine | wine64
+wine-32 | - | wine32
+wine-mono | wine-mono | -
+wine-gecko | wine-gecko | -
+lib32-gnutls | lib32-gnutls | -
+lib32-sdl2 | lib32-sdl2 | -
+lib32-libpulse | lib32-libpulse | -
+lib32-alsa-plugins | lib32-alsa-plugins | -
+lib32-giflib | lib32-giflib | -
+lib32-libpng | lib32-libpng | -
+lib32-libldap | lib32-libldap | -
+lib32-openal | lib32-openal | -
+lib32-libxcomposite | lib32-libxcomposite | -
+lib32-libxinerama | lib32-libxinerama | -
+lib32-opencl-icd-loader | lib32-opencl-icd-loader | -
+lib32-libxml2 | lib32-libxml2 | -
+lib32-mpg123 | lib32-mpg123 | -
+lib32-gst-plugins-base-libs | lib32-gst-plugins-base-libs | -
+winetricks
+gamemode
+gamemode-32 | lib32-gamemode | -
+mangohud | mangohud | -
+mangohud-32 | lib32-mangohud | -
+
+# ── Fonts ────────────────────────────────────
+jetbrains-mono-nerd | ttf-jetbrains-mono-nerd | fonts-jetbrains-mono
+firacode-nerd | ttf-firacode-nerd | fonts-firacode
+noto-fonts | noto-fonts | fonts-noto
+noto-fonts-emoji | noto-fonts-emoji | fonts-noto-color-emoji
+
+# ── CLI tools ────────────────────────────────
+flatpak
+eza
+bat
+fd | fd | fd-find
+dust | dust | -
+procs | procs | -
+bottom | bottom | -
+zoxide
+lazygit
+docker
+docker-compose
+stow
